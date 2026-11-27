@@ -1430,29 +1430,4 @@ Overall Compliance = Average(OWASP Score, CIS Score, NIST Score)
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
----
 
-### Module Mapping (PGCP-ITISS)
-
-| Module | Coverage |
-|--------|----------|
-| ITISS01 — Computer Networks | VPC, subnets, ACLs, routing |
-| ITISS02 — OS & Administration | Linux hardening, Bash scripts |
-| ITISS03 — Programming | Python automation, MySQL, Node.js |
-| ITISS04 — IT Infra & DevOps | Docker, K8s, Jenkins, AWS |
-| ITISS05 — Network Defense | SIEM |
-| ITISS06 — Security Concepts | OWASP ZAP, SAST, DAST |
-| ITISS07 — Cyber Forensics + PKI | TLS certs, digital signatures |
-| ITISS08 — Compliance Audit | NIST, ISO 27001 reporting |
-
----
-
-## 📄 License
-
-This project is built for educational purposes as part of the PGCP-ITISS program.
-
----
-
-> **"Security is not a product, but a process."** — This pipeline embodies that philosophy by embedding security into every commit, every build, and every deployment.
-
-**🔗 Repository:** [github.com/9MayanK2/DevSecOps](https://github.com/9MayanK2/DevSecOps)
