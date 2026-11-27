@@ -1,1 +1,1 @@
-# -SentinelAI-Ops
+# SentinelAI-Ops
