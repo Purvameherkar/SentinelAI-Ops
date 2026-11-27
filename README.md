@@ -22,7 +22,6 @@
 12. [Environment Configuration](#-environment-configuration)
 13. [Pre-Commit Hooks](#-pre-commit-hooks)
 14. [Quick Start Guide](#-quick-start-guide)
-
 ---
 
 ## 🎯 Project Overview
